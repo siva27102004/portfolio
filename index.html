@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>T. Venkata Siva Sai | Aspiring Data Analyst</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+    body { background: #0f172a; color: #e5e7eb; line-height: 1.6; }
+    a { color: #38bdf8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header { padding: 2rem 1.5rem; border-bottom: 1px solid #1f2937; position: sticky; top: 0; background: rgba(15,23,42,0.95); backdrop-filter: blur(8px); z-index: 50; }
+    .container { max-width: 960px; margin: 0 auto; }
+    nav { display: flex; align-items: center; justify-content: space-between; }
+    nav .logo { font-weight: 700; letter-spacing: 0.06em; font-size: 1rem; text-transform: uppercase; }
+    nav ul { list-style: none; display: flex; gap: 1.5rem; font-size: 0.95rem; }
+    nav ul li a { padding-bottom: 0.15rem; border-bottom: 2px solid transparent; }
+    nav ul li a:hover { border-color: #38bdf8; }
+
+    .hero { padding: 3rem 1.5rem 2rem; }
+    .hero-grid { display: grid; grid-template-columns: minmax(0,2.1fr) minmax(0,1.4fr); gap: 2rem; align-items: center; }
+    .hero-title { font-size: 2.1rem; font-weight: 700; margin-bottom: 0.75rem; }
+    .hero-subtitle { color: #9ca3af; margin-bottom: 1.25rem; }
+    .hero-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.75rem; }
+    .badge { border-radius: 999px; padding: 0.3rem 0.8rem; font-size: 0.8rem; border: 1px solid #1f2937; background: #020617; color: #e5e7eb; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .btn-primary, .btn-outline { padding: 0.6rem 1.3rem; border-radius: 999px; font-size: 0.9rem; cursor: pointer; border: 1px solid transparent; display: inline-flex; align-items: center; gap: 0.4rem; }
+    .btn-primary { background: #38bdf8; color: #020617; font-weight: 600; }
+    .btn-primary:hover { background: #0ea5e9; }
+    .btn-outline { background: transparent; border-color: #4b5563; color: #e5e7eb; }
+    .btn-outline:hover { border-color: #9ca3af; }
+
+    .hero-card { border-radius: 1rem; padding: 1.5rem; border: 1px solid #1f2937; background: radial-gradient(circle at top, #1f2937 0, #020617 55%); }
+    .hero-card h2 { font-size: 1.1rem; margin-bottom: 0.75rem; }
+    .hero-card ul { list-style: none; font-size: 0.9rem; }
+    .hero-card li { margin-bottom: 0.4rem; }
+
+    section { padding: 2.5rem 1.5rem; border-top: 1px solid #111827; }
+    section h2 { font-size: 1.4rem; margin-bottom: 0.5rem; }
+    .section-subtitle { color: #9ca3af; font-size: 0.9rem; margin-bottom: 1.5rem; }
+
+    .two-col { display: grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap: 2rem; }
+
+    .timeline-item { border-left: 2px solid #1f2937; padding-left: 1rem; margin-bottom: 1rem; position: relative; }
+    .timeline-item::before { content: ""; width: 10px; height: 10px; border-radius: 999px; background: #38bdf8; position: absolute; left: -6px; top: 4px; }
+    .timeline-title { font-weight: 600; font-size: 1rem; }
+    .timeline-meta { font-size: 0.85rem; color: #9ca3af; margin-bottom: 0.15rem; }
+
+    .chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+    .chip { font-size: 0.8rem; padding: 0.3rem 0.7rem; border-radius: 999px; border: 1px solid #1f2937; background: #020617; }
+
+    .project-card { border-radius: 0.9rem; border: 1px solid #1f2937; padding: 1.4rem; background: #020617; }
+    .project-title { font-weight: 600; margin-bottom: 0.3rem; }
+    .project-tech { font-size: 0.8rem; color: #9ca3af; margin-bottom: 0.7rem; }
+    .project-card ul { font-size: 0.88rem; margin-left: 1.1rem; }
+    .project-card li { margin-bottom: 0.3rem; }
+
+    .list-clean { list-style: none; font-size: 0.9rem; }
+    .list-clean li { margin-bottom: 0.4rem; }
+
+    footer { padding: 1.5rem; border-top: 1px solid #111827; text-align: center; font-size: 0.85rem; color: #6b7280; }
+
+    @media (max-width: 768px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      header { position: static; }
+      nav { flex-direction: column; align-items: flex-start; gap: 0.75rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">T. VENKATA SIVA SAI</div>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <p style="font-size:0.85rem;color:#9ca3af;margin-bottom:0.4rem;">Aspiring Data Analyst · Power BI · SQL</p>
+          <h1 class="hero-title">Turning HR and business data into clear, actionable insights.</h1>
+          <p class="hero-subtitle">
+            2026 Computer Science graduate focused on data analytics, visualization, and dashboarding using Power BI and SQL.
+          </p>
+          <div class="hero-badges">
+            <span class="badge">Power BI</span>
+            <span class="badge">Power Query</span>
+            <span class="badge">SQL</span>
+            <span class="badge">Microsoft SQL Server</span>
+            <span class="badge">Data Visualization</span>
+          </div>
+          <div class="hero-actions">
+            <a href="#projects" class="btn-primary">View Projects</a>
+            <a href="#contact" class="btn-outline">Contact Me</a>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <h2>Quick profile</h2>
+          <ul>
+            <li><strong>Name:</strong> T. Venkata Siva Sai</li>
+            <li><strong>Role:</strong> Aspiring Data Analyst</li>
+            <li><strong>Location:</strong> Vijayawada, Andhra Pradesh, India</li>
+            <li><strong>Graduation:</strong> B.Tech CSE, 2026</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <div class="container two-col">
+        <div>
+          <h2>About</h2>
+          <p class="section-subtitle">
+            A brief overview of background and interests as a future data analyst.
+          </p>
+          <p>
+            I am a 2026 B.Tech Computer Science and Engineering graduate aspiring to build a career as a **Data** Analyst, with strong interest in analytics, visualization, and data‑driven problem solving. [file:21]
+          </p>
+          <p style="margin-top:0.6rem;">
+            With foundation in SQL, Power BI, and Microsoft SQL Server, I focus on transforming raw data into dashboards that support better decisions and clear storytelling. [file:21][web:23]
+          </p>
+        </div>
+        <div>
+          <h2>Highlights</h2>
+          <ul class="list-clean">
+            <li>Hands‑on experience building an HR Analytics Dashboard in Power BI from raw Excel data. [file:21]</li>
+            <li>Active in organizing technical events and coding challenges through ACM student chapters. [file:21]</li>
+            <li>Certified in Fundamentals of Artificial Intelligence (NPTEL). [file:21]</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <div class="container two-col">
+        <div>
+          <h2>Skills</h2>
+          <p class="section-subtitle">
+            Core technical tools and technologies used to analyze and visualize data.
+          </p>
+          <h3 style="font-size:1rem;margin-bottom:0.3rem;">Tools</h3>
+          <div class="chips">
+            <span class="chip">Power BI</span>
+            <span class="chip">Power Query</span>
+          </div>
+          <h3 style="font-size:1rem;margin:0.9rem 0 0.3rem;">Programming / Query</h3>
+          <div class="chips">
+            <span class="chip">SQL</span>
+          </div>
+          <h3 style="font-size:1rem;margin:0.9rem 0 0.3rem;">Databases</h3>
+          <div class="chips">
+            <span class="chip">Microsoft SQL Server</span>
+          </div>
+        </div>
+        <div>
+          <h2>What I work on</h2>
+          <ul class="list-clean">
+            <li>Cleaning and transforming data using Power Query and SQL. [file:21][web:31]</li>
+            <li>Building interactive dashboards and reports in Power BI with DAX measures. [file:21][web:31]</li>
+            <li>Designing KPIs and visual layouts that improve readability and user experience. [file:21][web:28]</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <div class="container">
+        <h2>Projects</h2>
+        <p class="section-subtitle">
+          Selected work demonstrating use of Power BI and SQL for business‑ready analytics.
+        </p>
+
+        <div class="project-card">
+          <div class="project-title">HR Analytics Dashboard</div>
+          <div class="project-tech">Power BI · Power Query · DAX · Excel · HR Analytics</div>
+          <ul>
+            <li>Connected and imported raw HR data from Excel and prepared it using Power Query, including fixing headers and creating conditional columns. [file:21]</li>
+            <li>Modeled data and created calculated columns and DAX measures for KPIs such as attrition rate, active employees, and average age. [file:21][web:31]</li>
+            <li>Designed a single‑page interactive dashboard with KPI cards, pie charts, bar charts, matrix heat map, and donut charts. [file:21][web:28]</li>
+            <li>Applied custom sorting to organize age bands and categorical fields for accurate visual sequencing. [file:21]</li>
+            <li>Implemented slicers and filters to explore data by education, department, age group, and gender, improving insight discovery for HR stakeholders. [file:21][web:28]</li>
+            <li>Customized colors, formatting, and layout to enhance readability and overall user experience. [file:21]</li>
+          </ul>
+          <!-- Optional: add links when available -->
+          <!-- <p style="margin-top:0.7rem;font-size:0.85rem;">
+            <a href="YOUR_PUBLISHED_DASHBOARD_LINK" target="_blank">View live dashboard</a> ·
+            <a href="YOUR_GITHUB_OR_NOTEBOOK_LINK" target="_blank">View project details</a>
+          </p> -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Activities -->
+    <section id="education">
+      <div class="container two-col">
+        <div>
+          <h2>Education</h2>
+          <p class="section-subtitle">
+            Academic background supporting data and computing fundamentals.
+          </p>
+
+          <div class="timeline-item">
+            <div class="timeline-title">Bachelor of Technology, Computer Science and Engineering</div>
+            <div class="timeline-meta">Vasireddy Venkatadri Institute of Technology · 2022 – 2026 · 70%</div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-title">Intermediate</div>
+            <div class="timeline-meta">Sri Chaitanya Junior College · 2020 – 2022 · 70%</div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-title">SSC</div>
+            <div class="timeline-meta">Prithviraj High School · 2019 – 2020 · 97%</div>
+          </div>
+        </div>
+
+        <div>
+          <h2>Leadership & Events</h2>
+          <p class="section-subtitle">
+            Extra‑curricular roles that build teamwork and communication skills.
+          </p>
+          <ul class="list-clean">
+            <li>
+              ACM (Association for Computing Machinery), Student Member Organizer at VVIT‑ACM Guntur & VVIT‑ACM‑Women. [file:21]
+            </li>
+            <li>
+              Organized technical events such as Spardha and Aavega, coding challenges including Code Companion and Survival Saga, expert talks, and workshops. [file:21]
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Contact -->
+    <section id="certifications">
+      <div class="container two-col">
+        <div>
+          <h2>Certifications</h2>
+          <p class="section-subtitle">
+            Formal recognition of skills related to AI and analytics.
+          </p>
+          <ul class="list-clean">
+            <li>Fundamentals of Artificial Intelligence – NPTEL. [file:21]</li>
+          </ul>
+        </div>
+
+        <div id="contact">
+          <h2>Contact</h2>
+          <p class="section-subtitle">
+            Best ways to reach out for opportunities or collaborations.
+          </p>
+          <ul class="list-clean">
+            <li><strong>Phone:</strong> +91‑9059180629</li>
+            <li><strong>Email:</strong> <a href="mailto:venkatasivasaithota5@gmail.com">venkatasivasaithota5@gmail.com</a></li>
+            <li><strong>LinkedIn:</strong> <a href="YOUR_LINKEDIN_URL" target="_blank">Add your LinkedIn profile link</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> T. Venkata Siva Sai · Aspiring Data Analyst
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
